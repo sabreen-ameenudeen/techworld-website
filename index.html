@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechWorld</title>
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--ink:#14213d;--muted:#56617a;--accent:#2457e6;--line:#dfe5f1}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1424;--card:#171f35;--ink:#e8edf9;--muted:#a5b0cb;--accent:#86a6ff;--line:#2a3555}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+section{padding:48px 0}
+h2{font-size:1.7rem;margin:0 0 20px}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:14px;padding-bottom:14px}
+header strong{font-size:1.4rem}
+nav a{margin-right:16px;text-decoration:none;font-weight:600}
+.hero{background:linear-gradient(135deg,#14213d,#2457e6);color:#fff;text-align:center;padding:80px 0}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 12px;line-height:1.2}
+.hero p{max-width:560px;margin:0 auto 28px}
+.hero a{display:inline-block;background:#fff;color:#14213d;padding:12px 26px;border-radius:8px;font-weight:700;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 8px}
+.card p{margin:0;color:var(--muted)}
+.icon{font-size:2rem}
+#tips li{margin-bottom:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--line);text-align:center;padding:24px;color:var(--muted)}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap">
+    <strong>Tech<span style="color:var(--accent)">World</span></strong>
+    <nav aria-label="Main">
+      <a href="#topics">Topics</a>
+      <a href="#tips">Tips</a>
+      <a href="#glossary">Glossary</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Technology, explained simply</h1>
+    <p>TechWorld helps curious people understand the ideas and tools shaping everyday life.</p>
+    <a href="#topics">Explore topics</a>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="topics">
+  <h2>Explore topics</h2>
+  <div class="grid">
+    <article class="card"><div class="icon" aria-hidden="true">🤖</div><h3>Artificial intelligence</h3><p>Software that learns patterns from data to recognise images, understand language and help make decisions.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">🔒</div><h3>Cybersecurity</h3><p>The practice of protecting devices, accounts and networks from theft, damage and unwanted access.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">☁️</div><h3>Cloud computing</h3><p>Storage and computing power delivered over the internet, so you can work from almost any device.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">💻</div><h3>Web development</h3><p>Building websites with HTML for structure, CSS for style and JavaScript for interaction.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">📱</div><h3>Mobile technology</h3><p>Phones, tablets and apps that keep people connected, informed and productive on the move.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">📡</div><h3>Internet of Things</h3><p>Everyday objects such as watches, lights and appliances that collect and share data.</p></article>
+  </div>
+</section>
+
+<section id="tips">
+  <h2>Smart tech habits</h2>
+  <ul>
+    <li><b>Use a password manager</b> and a different password for every account.</li>
+    <li><b>Turn on two-factor authentication</b> wherever it is offered.</li>
+    <li><b>Install updates</b> promptly, because they often fix security flaws.</li>
+    <li><b>Back up important files</b> to a second place.</li>
+    <li><b>Check links carefully</b> before clicking or entering details.</li>
+  </ul>
+</section>
+
+<section id="glossary">
+  <h2>Glossary</h2>
+  <details><summary>Algorithm</summary><p>A set of step-by-step instructions for solving a problem.</p></details>
+  <details><summary>Bandwidth</summary><p>The maximum amount of data a connection can carry in a given time.</p></details>
+  <details><summary>Encryption</summary><p>Scrambling information so that only someone with the right key can read it.</p></details>
+  <details><summary>Open source</summary><p>Software whose code anyone may view, use and change under its licence.</p></details>
+</section>
+
+<section id="about">
+  <h2>About TechWorld</h2>
+  <p>TechWorld is a general technology website for students, beginners and anyone who wants clear explanations without heavy jargon.</p>
+</section>
+
+</main>
+
+<footer>© 2026 TechWorld · <a href="#top">Back to top</a></footer>
+</body>
+</html>
